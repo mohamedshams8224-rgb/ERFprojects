@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ERFprojects/ERFprojects.csproj" />
+  <Project Path="LINQAPP/LINQAPP.csproj" Id="647a130c-84cf-4557-a214-0eaa9689cc7d" />
+  <Project Path="Sales_System/Sales_System.csproj" Id="44c7707a-285b-4fe2-9f47-99a51856eb4f" />
+  <Project Path="Student System/Student System.csproj" Id="7dec4532-966b-4836-a3c4-6e8648ecea2b" />
+</Solution>
